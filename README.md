@@ -15,7 +15,7 @@
 
 ## 🌱 About Me
 
-B.E. CSE (Data Science) graduate, 2026, from Mysore College of Engineering & Management (CGPA 8.2). I build Python applications end to end: backend APIs, databases, background jobs, ML models, and dashboards that people can actually use.
+B.E. CSE (Data Science) graduate, 2026, from Visvesvaraya Technological University (CGPA 8.2). I build Python applications end to end: backend APIs, databases, background jobs, ML models, and dashboards that people can actually use.
 
 - 🔭 Working on **RAG pipelines, LLM integration & agentic AI**
 - 🌱 Exploring **vector databases & CI/CD for AI**
