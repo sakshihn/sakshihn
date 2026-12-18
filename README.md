@@ -13,10 +13,10 @@
 
 <br/>
 
-✦ &nbsp;**Currently exploring** — RAG, LLMs & Agentic AI  
-✦ &nbsp;**Education** — B.E. CSE (Data Science) · VTU '26  
-✦ &nbsp;**Open Source** — GSSoC '25 · OSCI '25  
-✦ &nbsp;**Opportunities** — Python Full Stack & AI Engineering
+✦ &nbsp;**Currently exploring** - RAG, LLMs & Agentic AI  
+✦ &nbsp;**Education** - B.E. CSE (Data Science) · VTU '26  
+✦ &nbsp;**Open Source** - GSSoC '25 · OSCI '25  
+✦ &nbsp;**Opportunities** - Python Full Stack & AI Engineering
 
 <br/>
 
